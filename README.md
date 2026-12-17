@@ -17,6 +17,24 @@ EnergyLens is an end-to-end machine learning project that transforms hourly appl
 | Improvement over persistence | 14.76% lower test RMSE |
 | Interface | Streamlit |
 
+## Application Preview
+
+### Next-hour energy forecasting
+
+![Forecast and KPIs](docs/screenshots/overview-forecast.png)
+
+### Consumption history and forecast
+
+![Consumption history](docs/screenshots/overview-history.png)
+
+### Historical consumption analytics
+
+![Consumption analytics](docs/screenshots/consumption-analytics.png)
+
+### Model evaluation
+
+![Model performance](docs/screenshots/model-performance.png)
+
 ## Dashboard
 
 - **Overview:** upload a CSV or load the sample dataset, validate historical readings, generate a next-hour forecast, inspect key metrics, explore the consumption chart and export results.
