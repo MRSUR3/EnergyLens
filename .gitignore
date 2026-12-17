@@ -59,3 +59,6 @@ credentials.json
 /check_features.py
 /check_prediction.py
 /check_preprocessing.py
+
+research_exports/
+energydata_complete.csv

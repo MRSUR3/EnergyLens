@@ -44,6 +44,18 @@ EnergyLens is an end-to-end machine learning project that transforms hourly appl
 
 ## Machine learning methodology
 
+### Model development notebook
+
+The complete machine learning workflow, including
+exploratory data analysis, feature engineering,
+model comparison, hyperparameter optimisation and
+final evaluation, is documented in the
+[EnergyLens Model Development notebook](notebooks/EnergyLens_Model_Development.ipynb).
+
+The notebook contains the original recorded research results,
+while the application uses separately verified deployment
+artifacts.
+
 ### Dataset and exploratory analysis
 
 The project uses the [Appliances Energy Prediction dataset](https://doi.org/10.24432/C5VC8G) from the UCI Machine Learning Repository. The original dataset contains 19,735 observations recorded at 10-minute intervals and includes appliance energy measurements, environmental readings and weather variables.
