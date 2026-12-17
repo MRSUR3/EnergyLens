@@ -1,0 +1,15 @@
+{
+    "threshold_wh": 1700,
+    "threshold_operator": ">=",
+    "actual_peaks": 18,
+    "predicted_peaks": 1,
+    "true_positives": 0,
+    "false_positives": 1,
+    "false_negatives": 18,
+    "true_negatives": 471,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1_score": 0.0,
+    "normal_consumption_mae": 143.9873381724393,
+    "peak_consumption_mae": 961.8098038838149
+}

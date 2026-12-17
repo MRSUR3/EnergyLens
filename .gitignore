@@ -1,0 +1,61 @@
+# Virtual environments
+.venv/
+.venv-clean/
+venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local secrets
+.env
+.streamlit/secrets.toml
+
+# Temporary backups
+backup_phase_*/
+requirements_backup.txt
+
+# Local browser acceptance testing
+/EnergyLens_Browser_Acceptance/
+/acceptance_downloads/
+
+# Generated diagnostic reports
+/benchmark_*.txt
+/predeployment_report.txt
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local editor settings
+.vscode/
+
+# Additional sensitive files
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Private user datasets
+/data/private/
+/data/uploads/
+
+# Local diagnostic files
+/reports/
+/dependency_audit.txt
+/requirements-clean-lock.txt
+/requirements-lock.txt
+/check_evaluation.py
+/check_features.py
+/check_prediction.py
+/check_preprocessing.py

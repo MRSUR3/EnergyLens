@@ -1,0 +1,19 @@
+
+# EnergyLens v1.0.0
+# Production dependencies
+
+# Application framework
+streamlit==1.68.0
+
+# Data processing
+pandas==2.2.3
+numpy==2.4.6
+
+# Machine learning and model inference
+scikit-learn==1.6.1
+joblib==1.6.0
+scipy==1.18.1
+threadpoolctl==3.8.0
+
+# Interactive visualisations
+plotly==7.2.0

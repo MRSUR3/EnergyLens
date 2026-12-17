@@ -1,0 +1,14 @@
+{
+    "algorithm": "sha256",
+    "files": {
+        "models/random_forest_model.joblib": "8f87062114e7b54bcb12f816b8da30405d2449429401e7ca09042f6d345ab57f",
+        "models/feature_names.joblib": "d6f651602e4220e0c8c0b035d09fc485b19885d8d3703d00e15cd06aa293932e",
+        "models/metadata.json": "275f77b35eea7f95ff6af746f8462ff10112cb96bcd82d007fa24a0613f2164e",
+        "evaluation/evaluation_summary_backup.json": "1ee2ee99fbdcae84344afc2d10d2fe92340917ec24870d80c49b773ec569b60c",
+        "evaluation/test_predictions.csv": "995cb9adcac27b079f74e01f525f1080de1feeec5c1d10fbaa200445260b6871",
+        "evaluation/model_comparison.csv": "b4b1b8b654912d0f12710edd473fdc5bd0b3e4e80855cfa5c29488966677318e",
+        "evaluation/feature_importance.csv": "0af4f73cde7f444b5ed3827f221f77793a02c6192facb277d6efd3454c4a3b7b",
+        "evaluation/peak_performance.json": "3e60cb5647a8f095e5118f81753804efa3e48360401651379c1c2b2ea2ba20b6",
+        "evaluation/reference_test_features.csv": "6c0cc1fa07939b63206a6094b64de784c02c14d0edf838ac7e4837bbcd55896f"
+    }
+}

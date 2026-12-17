@@ -1,0 +1,9 @@
+model,stage,MAE,RMSE,R2,evaluation_set
+Persistence,Baseline,217.31,403.0,0.06,Validation
+Linear Regression,Initial modelling,206.36,338.0,0.34,Validation
+Decision Tree,Initial modelling,205.954,346.097,0.307,Validation
+Random Forest,Initial modelling,197.262,331.063,0.366,Validation
+Random Forest + Cyclical Features,Feature engineering,191.245,319.771,0.409,Validation
+XGBoost + Cyclical Features,Boosting,188.658,317.008,0.419,Validation
+Tuned XGBoost,Hyperparameter optimisation,192.212,321.538,0.402,Validation
+Tuned Random Forest,Hyperparameter optimisation,185.895,308.878,0.448,Validation

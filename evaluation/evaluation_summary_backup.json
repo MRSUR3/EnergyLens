@@ -1,0 +1,44 @@
+{
+    "model_name": "Optimised Random Forest",
+    "model_version": "1.0.0",
+    "forecast_horizon_hours": 1,
+    "target": "Appliances",
+    "unit": "Wh",
+    "test_metrics": {
+        "MAE": 174.0297960965307,
+        "RMSE": 304.89480948539403,
+        "R2": 0.48642972291790565
+    },
+    "baseline_metrics": {
+        "MAE": 187.57142857142858,
+        "RMSE": 357.6901520841176,
+        "R2": 0.29317193418398646
+    },
+    "mae_improvement_percent": 7.219453718528953,
+    "rmse_improvement_percent": 14.760077204000776,
+    "r2_absolute_improvement": 0.1932577887339192,
+    "test_observations": 490,
+    "test_start": "2016-05-07 08:00:00",
+    "test_end": "2016-05-27 17:00:00",
+    "residual_summary": {
+        "mean": -17.06851100221554,
+        "median": -31.440545587906257,
+        "standard_deviation": 304.7277784930558,
+        "minimum": -1022.5342851635812,
+        "maximum": 2382.326034477866,
+        "skewness": 2.060443455033448,
+        "underprediction_percent": 35.91836734693877,
+        "overprediction_percent": 64.08163265306122,
+        "exact_prediction_percent": 0.0
+    },
+    "evaluation_methodology": {
+        "split_type": "Chronological",
+        "training_percent": 70,
+        "validation_percent": 15,
+        "testing_percent": 15,
+        "cross_validation": "TimeSeriesSplit",
+        "cross_validation_folds": 5,
+        "final_training_percent": 85,
+        "forecast_strategy": "One-step-ahead rolling forecast using observed historical consumption"
+    }
+}

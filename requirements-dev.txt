@@ -1,0 +1,7 @@
+
+# EnergyLens development dependencies
+
+-r requirements.txt
+
+# Automated testing
+pytest==9.2.0

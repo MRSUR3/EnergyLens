@@ -1,0 +1,53 @@
+{
+    "model_name": "Optimised Random Forest",
+    "model_version": "1.0.0",
+    "forecast_horizon_hours": 1,
+    "target": "Appliances",
+    "unit": "Wh",
+    "features": [
+        "hour_of_day",
+        "day_of_week",
+        "month",
+        "is_weekend",
+        "lag_1",
+        "lag_2",
+        "lag_24",
+        "hour_sin",
+        "hour_cos",
+        "day_sin",
+        "day_cos"
+    ],
+    "test_metrics": {
+        "MAE": 174.03,
+        "RMSE": 304.895,
+        "R2": 0.486
+    },
+    "baseline_metrics": {
+        "MAE": 187.571,
+        "RMSE": 357.69,
+        "R2": 0.293
+    },
+    "rmse_improvement_percent": 14.76,
+    "peak_threshold_wh": 1700,
+    "peak_detection_recall": 0.0,
+    "hyperparameters": {
+        "n_estimators": 500,
+        "min_samples_split": 5,
+        "min_samples_leaf": 4,
+        "max_features": "log2",
+        "max_depth": 15
+    },
+    "libraries_versions": {
+        "scikit-learn": "1.6.1",
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "joblib": "1.6.0"
+    },
+    "limitations": [
+        "Trained on data from one household",
+        "Limited seasonal coverage",
+        "Poor extreme consumption prediction",
+        "Requires recent hourly consumption data",
+        "Not suitable for peak consumption alerts"
+    ]
+}

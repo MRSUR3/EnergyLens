@@ -1,0 +1,197 @@
+
+/* ==============================
+   EnergyLens Design System
+   ============================== */
+
+:root {
+    --el-primary: #34D399;
+    --el-forecast: #FBBF24;
+    --el-background: #0B1120;
+    --el-surface: #172233;
+    --el-text: #F1F5F9;
+    --el-muted: #94A3B8;
+    --el-border: #334155;
+    --el-error: #EF4444;
+}
+
+
+/* Page layout */
+
+.block-container {
+    max-width: 1440px;
+    padding-top: 2.5rem;
+    padding-bottom: 2rem;
+}
+
+
+/* Headings */
+
+h1 {
+    letter-spacing: -0.035em;
+    font-weight: 700;
+}
+
+h2 {
+    letter-spacing: -0.025em;
+    font-weight: 600;
+}
+
+h3 {
+    font-weight: 600;
+}
+
+
+/* Metric cards */
+
+[data-testid="stMetric"] {
+    background-color: var(--el-surface);
+    border: 1px solid var(--el-border);
+    border-radius: 12px;
+    padding: 18px;
+    height: 100%;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--el-muted);
+}
+
+[data-testid="stMetricValue"] {
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* Buttons */
+
+.stButton > button,
+.stDownloadButton > button {
+    border-radius: 8px;
+    min-height: 42px;
+    font-weight: 500;
+}
+
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    border-right: 1px solid var(--el-border);
+}
+
+
+/* Custom brand header */
+
+.el-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.el-brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: var(--el-primary);
+    color: var(--el-background);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.el-brand-name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    color: var(--el-text);
+}
+
+.el-brand-tagline {
+    font-size: 0.72rem;
+    color: var(--el-muted);
+    line-height: 1.4;
+}
+
+
+/* Page header */
+
+.el-page-header {
+    margin-bottom: 24px;
+}
+
+.el-eyebrow {
+    color: var(--el-primary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.el-page-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    color: var(--el-text);
+}
+
+.el-page-description {
+    color: var(--el-muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 850px;
+}
+
+
+/* Footer */
+
+.el-footer {
+    border-top: 1px solid var(--el-border);
+    margin-top: 36px;
+    padding-top: 20px;
+    padding-bottom: 12px;
+    color: var(--el-muted);
+    font-size: 0.78rem;
+    text-align: center;
+    line-height: 1.8;
+}
+
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+    .block-container {
+        max-width: 1440px;
+        padding-top: 4rem;
+        padding-bottom: 2rem;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 12px;
+    }
+
+    .el-page-title {
+        font-size: 1.8rem;
+    }
+}
+
+/* Compact dashboard spacing */
+
+[data-testid="stMainBlockContainer"] hr,
+[data-testid="stSidebar"] hr {
+    margin-top: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.el-page-header {
+    margin-bottom: 12px;
+}
+
+.el-brand {
+    margin-bottom: 8px;
+}

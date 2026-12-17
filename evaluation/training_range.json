@@ -1,0 +1,7 @@
+{
+    "training_min_wh": 170.0,
+    "training_max_wh": 3650.0,
+    "training_mean_wh": 580.7069555302166,
+    "training_median_wh": 370.0,
+    "training_observations": 2631
+}
