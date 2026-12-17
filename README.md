@@ -116,6 +116,13 @@ The model tends to underestimate extreme usage and can overestimate low-consumpt
 
 EnergyLens is a forecasting demonstration and exploratory analytics tool. It is not designed for safety-critical peak alerts, equipment control, billing or guaranteed energy savings. It provides point forecasts rather than calibrated prediction intervals.
 
+Although the test period was excluded from model fitting
+and validation-based model selection, the initial
+exploratory analysis included the full dataset.
+Future research should restrict exploratory feature
+selection to training data and evaluate the model
+on an independently collected dataset.
+
 ## Technology stack
 
 - **Python 3.13** — development and inference
