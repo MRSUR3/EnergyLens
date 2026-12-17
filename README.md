@@ -200,7 +200,14 @@ Candanedo, L. (2017). *Appliances Energy Prediction* [Dataset]. UCI Machine Lear
 
 The original dataset is distributed under the [Creative Commons Attribution 4.0 International (CC BY 4.0) license](https://creativecommons.org/licenses/by/4.0/). Changes in this project include hourly aggregation, feature engineering, chronological splitting, and the creation of derived evaluation tables. Synthetic test fixtures are separate from the original dataset.
 
-The dataset license does not automatically license the EnergyLens application code. A separate code license has not yet been selected.
+The original EnergyLens application code and associated
+documentation are licensed under the [MIT License](LICENSE).
+
+The original dataset and dataset-derived materials are
+subject to CC BY 4.0 where applicable.
+
+See [DATA_LICENSE.md](DATA_LICENSE.md) for dataset
+attribution, modifications and licensing scope.
 
 ## Author
 
