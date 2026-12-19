@@ -2,6 +2,8 @@
 
 [![EnergyLens CI](https://github.com/MRSUR3/EnergyLens/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MRSUR3/EnergyLens/actions/workflows/ci.yml)
 
+**Live application:** [Launch EnergyLens](https://energylens-forecasting.streamlit.app/)
+
 **One-hour-ahead appliance energy consumption forecasting and historical consumption analytics.**
 
 EnergyLens is an end-to-end machine learning project that transforms hourly appliance energy readings into a next-hour forecast, interactive consumption visualisations and transparent model evaluation. It combines time-series regression, a trained Random Forest model, a modular Python backend and a Streamlit dashboard.
